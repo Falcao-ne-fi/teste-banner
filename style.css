@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: row;
+    gap: 50px;
+    height: 78px;
+    background-color: #629bc4;
+    color: #ffffff;
+}
+#div1{
+    padding-left: 10px;
+    /* padding-top: 10px; */
+}
+#div1 h3{
+    font-family: "Pacifico", cursive;
+    font-size: 25px;
+}
+p{
+    font-family: "Oswald", sans-serif;
+    
+}
+
+#div2{
+    flex-direction: row;
+    display: flex;
+    justify-content:  center;
+    gap: 27px;
+    padding-left: 700px;
+    font-size: 20px;
+}
+#sec1{
+    background-image: url("wallpapersden.com_slime-rancher-2022_2560x1440.jpg");
+    background-size: 1920px;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Oswald", sans-serif;
+}
+#sec1 h1{
+    font-size: 100px;
+    color: #286fcc;
+}
+#sec2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#sec2 h2{
+    padding-top: 14px;
+    font-size: 38px;
+    font-family: "Oswald", sans-serif;
+}
+#sec2 p{
+    width: 93vw;
+    font-size: 15px;
+    text-align: center;
+    padding-top: 20px;
+}
